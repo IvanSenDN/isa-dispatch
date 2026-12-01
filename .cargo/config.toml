@@ -1,0 +1,22 @@
+[target.x86_64-unknown-linux-gnu]
+rustflags = [
+    "-Clink-arg=-fuse-ld=lld",
+    "-Cllvm-args=-addrsig",
+    "-Clink-arg=-Wl,--icf=safe",
+]
+
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld"
+rustflags = [
+    "-Clinker-flavor=lld-link",
+    "-Cllvm-args=-addrsig",
+    "-Clink-arg=/OPT:SAFEICF",
+]
+
+# Optional on macOS with ld64.lld installed. Apple's linker already deduplicates.
+# [target.aarch64-apple-darwin]
+# rustflags = [
+#     "-Clink-arg=-fuse-ld=lld",
+#     "-Cllvm-args=-addrsig",
+#     "-Clink-arg=-Wl,--icf=safe",
+# ]

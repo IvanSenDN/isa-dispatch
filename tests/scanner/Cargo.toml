@@ -1,0 +1,6 @@
+[workspace]
+
+[package]
+name = "isa-scanner-fixture"
+version = "0.0.0"
+edition = "2024"

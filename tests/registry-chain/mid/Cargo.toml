@@ -1,0 +1,8 @@
+[package]
+name = "isa-cascade-mid"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dispatch-mid = { package = "isa-dispatch", version = "=0.2.0", registry = "probe" }
+chain-leaf = { package = "isa-cascade-leaf", version = "=0.1.0", registry = "probe" }

@@ -1,0 +1,11 @@
+[package]
+name = "isa-chain-mid"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+dispatch-mid = { package = "isa-dispatch", path = "../../../isa-dispatch" }
+
+[dependencies."probe-leaf"]
+package = "isa-chain-leaf"
+path = "../leaf"

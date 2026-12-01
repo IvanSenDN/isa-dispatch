@@ -1,0 +1,65 @@
+[package]
+name = "isa-codegen"
+description = "Procedural macro for instruction set specialization in isa-dispatch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = true
+
+[features]
+armv7_neon = []
+mips_msa = []
+powerpc_vector = []
+startup = []
+x86_64_v1 = []
+x86_64_v2 = []
+x86_64_v3 = []
+x86_64_v4 = []
+x86_32_v1 = []
+x86_32_v2 = []
+x86_32_v3 = []
+aarch64_v1 = []
+aarch64_v2 = []
+aarch64_v3 = []
+arm64ec_v1 = []
+armv7_v1 = []
+armv7_v2 = ["armv7_neon"]
+loongarch32_v1 = []
+loongarch32_v2 = []
+loongarch32_v3 = []
+loongarch64_v1 = []
+loongarch64_v2 = []
+loongarch64_v3 = []
+powerpc_v1 = []
+powerpc_v2 = ["powerpc_vector"]
+powerpc_v3 = ["powerpc_vector"]
+powerpc_v4 = ["powerpc_vector"]
+powerpc_v5 = ["powerpc_vector"]
+mips_v1 = []
+mips_v2 = ["mips_msa"]
+s390x_v1 = []
+s390x_v2 = []
+s390x_v3 = []
+s390x_v4 = []
+s390x_v5 = []
+wasm_v1 = []
+wasm_v2 = []
+wasm_v3 = []
+riscv_vector_v1 = []
+riscv_vector_v2 = []
+riscv_vector_v3 = []
+riscv_b = []
+
+[dependencies]
+isa-core = { version = "=0.1.0", path = "../isa-core", default-features = false }
+proc-macro2 = { workspace = true, features = ["proc-macro", "span-locations"] }
+quote = { workspace = true, features = ["proc-macro"] }
+syn = { workspace = true, features = ["full", "parsing", "printing", "proc-macro", "clone-impls", "visit", "visit-mut"] }
+
+[lints]
+workspace = true
+
+[lib]
+proc-macro = true

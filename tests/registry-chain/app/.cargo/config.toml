@@ -1,0 +1,9 @@
+[registries.probe]
+index = "https://isa-dispatch-test.invalid/index"
+
+[source.probe]
+registry = "https://isa-dispatch-test.invalid/index"
+replace-with = "fixture-packages"
+
+[source.fixture-packages]
+directory = "../registry"

@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = ["mid", "leaf"]
+
+[package]
+name = "isa-chain-probe"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+dispatch-app = { package = "isa-dispatch", path = "../../isa-dispatch" }
+probe-mid = { package = "isa-chain-mid", path = "mid" }
